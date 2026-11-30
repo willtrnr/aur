@@ -6,7 +6,7 @@
 _pkgname=llama.cpp
 pkgname="${_pkgname}-cuda-tqp-git"
 pkgver=0.4.0.r106.gf7c3638
-pkgrel=1
+pkgrel=2
 pkgdesc="Port of Facebook's LLaMA model in C/C++ (with NVIDIA CUDA optimizations and TurboQuant+)"
 arch=(x86_64)
 url='https://github.com/TheTom/llama-cpp-turboquant'
